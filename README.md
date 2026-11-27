@@ -1,10 +1,10 @@
-### Hi, I'm <ins>Juan Patiño-Echeverría</ins>
+### Hi, I'm <ins>Juan</ins>
 
 Mathematician based in New Zealand. I build numerical tools for dynamical systems and chaos, and I like turning messy data and hard maths into software people can actually use.
 
-- **PhD in Mathematics**, University of Auckland, on the transition to "wild chaos" in a four-dimensional Lorenz-like system, using bifurcation analysis and numerical continuation (published in *Chaos* and *Nonlinearity*)
+- **PhD in Mathematics**, University of Auckland, on the transition to wild chaos in a four-dimensional Lorenz-like system, using bifurcation analysis and numerical continuation (published in *Chaos* and *Nonlinearity*)
 - **Professional Teaching Fellow**, University of Auckland (2025–26): lectured numerical computation and mathematical modelling, and built interactive teaching applets
-- **Awards:** SIAM DS Red Sock Award (2025), ANZIAM T. M. Cherry Prize (2025)
+- **Awards:** SIAM DS Red Sock Award (2025), ANZIAM T. M. Cherry Prize (2025), NZMS Aitken Prize (2023)
 - **Links:** [jpatinoe.github.io](https://jpatinoe.github.io) · [LinkedIn](https://www.linkedin.com/in/jpatinoe)
 
 #### <ins>Selected projects</ins>
